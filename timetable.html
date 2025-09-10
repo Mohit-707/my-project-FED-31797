@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Employee Salary Table</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2e8b57;
+            margin-bottom: 30px;
+        }
+
+        table {
+            margin: auto;
+            width: 90%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #4caf50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        .edit-icon {
+            color: #0275d8;
+            cursor: pointer;
+        }
+
+        .delete-icon {
+            color: #d9534f;
+            cursor: pointer;
+        }
+
+        img {
+            border-radius: 50%;
+        }
+
+        .footer-link {
+            text-align: center;
+            margin-top: 30px;
+            background-color: #e0ffff;
+            padding: 15px;
+        }
+
+        .footer-link a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .footer-link a:hover {
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Employee Salary Overview</h1>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Salary</th>
+            <th>Photo</th>
+            <th>Edit</th>
+            <th>Delete</th>
+        </tr>
+
+        <tr>
+            <td>6620</td>
+            <td rowspan="4">Mohit Majhi</td>
+            <td>₹50,000 <i class="fa fa-indian-rupee-sign"></i></td>
+            <td><img src="mohit.jpg" alt="Mohit" width="50" height="50"/></td>
+            <td><i class="fa fa-pen-to-square edit-icon"></i></td>
+            <td><i class="fa fa-trash delete-icon"></i></td>
+        </tr>
+
+        <tr>
+            <td>7780</td>
+            <td>₹40,000 <i class="fa fa-indian-rupee-sign"></i></td>
+            <td><img src="mohit.jpg" alt="Mohit" width="50" height="50"/></td>
+            <td><i class="fa fa-pen-to-square edit-icon"></i></td>
+            <td><i class="fa fa-trash delete-icon"></i></td>
+        </tr>
+
+        <tr>
+            <td>7781</td>
+            <td>$40,000 <i class="fa fa-dollar-sign"></i></td>
+            <td><img src="mohit.jpg" alt="Mohit" width="50" height="50"/></td>
+            <td><i class="fa fa-pen-to-square edit-icon"></i></td>
+            <td><i class="fa fa-trash delete-icon"></i></td>
+        </tr>
+
+        <tr>
+            <td>7782</td>
+            <td>$40,000 <i class="fa fa-dollar-sign"></i></td>
+            <td><img src="mohit.jpg" alt="Mohit" width="50" height="50"/></td>
+            <td><i class="fa fa-pen-to-square edit-icon"></i></td>
+            <td><i class="fa fa-trash delete-icon"></i></td>
+        </tr>
+    </table>
+
+    <div class="footer-link">
+        <a href="studentable.html">Click here to view the Student Table</a>
+    </div>
+
+</body>
+</html>

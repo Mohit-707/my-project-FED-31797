@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <form>
+        <label for="n1">Enter number 1:</label>
+        <input type="number" id="n1" name="n1">
+        <br>
+        <br>
+        <label for="n2">Enter number 2:</label>
+        <input type="number" id="n2" name="n2">
+        <br>
+        <br>
+        <button type="button" onclick="calculator('add')">ADD (+)</button>
+        <button type="button" onclick="calculator('multiply')">Multiply (x)</button>
+        <button type="button" onclick="calculator('divide')">Divide (/)</button>
+        <button type="button" onclick="calculator('subtract')">subtract (-)</button>
+        <button type="button" onclick="erase()">CLEAR</button>
+        <br>
+        <br>
+            <label for="ans">Answer :</label>
+            <span id="ans"></span>
+    </form>
+
+
+    <script>
+        function calculator(operation){
+            const n1 = parseFloat(document.getElementById('n1').value);
+            const n2 = parseFloat(document.getElementById('n2').value);
+            let result;
+
+            if(isNaN(n1)||isNaN(n2)){
+                result = "please try again.";
+            }
+            else
+            {
+                switch(operation){
+
+                    case 'add':
+                        result=n1+n2;
+                        break;
+
+                    case 'subtract':
+                        result=n1-n2;
+                        break;
+
+                    case 'multiply':
+                        result=n1*n2;
+                        break;
+
+                    case 'divide':
+                        if(n2 === 0){
+                            result = 'cannot divide';
+                        }
+
+                        else{
+                            result=n1/n2;
+                        }
+                        
+                        break;
+                }
+            }
+            document.getElementById('ans').textContent = result;
+        }
+        function erase(){
+            document.getElementById('n1').value='';
+            document.getElementById('n2').value='';
+        }
+    </script>
+</body>
+</html>

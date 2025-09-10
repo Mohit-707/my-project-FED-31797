@@ -1,0 +1,82 @@
+# Entities
+ENTITY Passenger (
+    PassengerID: int PK,
+    Name: string,
+    Email: string,
+    Phone: string,
+    PassportNumber: string
+)
+
+ENTITY Flight (
+    FlightID: int PK,
+    FlightNumber: string,
+    DepartureTime: datetime,
+    ArrivalTime: datetime,
+    Source: string,
+    Destination: string,
+    Status: string
+)
+
+ENTITY Aircraft (
+    AircraftID: int PK,
+    Model: string,
+    Capacity: int
+)
+
+ENTITY Booking (
+    BookingID: int PK,
+    Date: date,
+    BookingStatus: string,
+    PaymentStatus: string
+)
+
+ENTITY Seat (
+    SeatID: int PK,
+    SeatNumber: string,
+    Class: string,
+    Availability: string
+)
+
+ENTITY Payment (
+    PaymentID: int PK,
+    Amount: float,
+    PaymentMethod: string,
+    PaymentDate: date
+)
+
+ENTITY Staff (
+    StaffID: int PK,
+    Name: string,
+    Role: string
+)
+
+# Relationships
+RELATIONSHIP Books (
+    Passenger 1,
+    Booking N
+)
+
+RELATIONSHIP Contains (
+    Booking N,
+    Flight 1
+)
+
+RELATIONSHIP Has (
+    Flight N,
+    Aircraft 1
+)
+
+RELATIONSHIP Assigned (
+    Booking 1,
+    Seat 1
+)
+
+RELATIONSHIP Pays (
+    Booking 1,
+    Payment 1
+)
+
+RELATIONSHIP OperatedBy (
+    Flight N,
+    Staff N
+)
